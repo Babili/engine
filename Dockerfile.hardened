@@ -1,4 +1,4 @@
-FROM ruby:3.4.10-alpine3.24 AS builder
+FROM ruby:3.4.13-alpine3.24 AS builder
 
 RUN apk add --no-cache build-base postgresql-dev yaml-dev ruby-dev
 
@@ -11,7 +11,7 @@ RUN bundle install
 
 COPY . .
 
-FROM ruby:3.4.10-alpine3.24
+FROM ruby:3.4.13-alpine3.24
 
 RUN apk add --no-cache libpq yaml tzdata gcompat \
   && addgroup -S babili \

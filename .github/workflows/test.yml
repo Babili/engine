@@ -21,7 +21,7 @@ jobs:
 
     services:
       postgres:
-        image: postgres:15.2-alpine3.17
+        image: postgres:15.20-alpine3.24
         env:
           POSTGRES_USER: postgres
           POSTGRES_PASSWORD: postgres
@@ -46,12 +46,12 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.4.10'
+          ruby-version: '3.4.13'
           bundler-cache: true
 
       - name: Prepare test database
@@ -65,12 +65,12 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.4.10'
+          ruby-version: '3.4.13'
           bundler-cache: true
 
       - name: Install security scanners

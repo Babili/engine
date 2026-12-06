@@ -1,4 +1,4 @@
-FROM ruby:3.4.10-alpine3.24
+FROM ruby:3.4.13-alpine3.24
 
 RUN apk add --update build-base tzdata git postgresql-dev yaml-dev ruby-dev gcompat \
   && rm -rf /var/cache/apk/* \

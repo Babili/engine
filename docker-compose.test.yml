@@ -6,7 +6,7 @@ networks:
 
 services:
   postgres-babili-test:
-    image: postgres:15.2-alpine3.17
+    image: postgres:15.20-alpine3.24
     networks:
       - main
     env_file: docker-compose.test.env
